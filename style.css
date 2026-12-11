@@ -267,6 +267,41 @@ section + section {
     font-weight: 600;
 }
 
+
+/* Research Identity / Hero */
+
+.hero {
+    margin-bottom: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hero-eyebrow {
+    color: #28648a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+}
+
+.hero-title {
+    color: #172b3b;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+    margin: 0 0 16px;
+}
+
+.hero-description {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
 /* ==================================================
    09. Education
    ================================================== */
