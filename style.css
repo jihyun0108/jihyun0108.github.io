@@ -115,7 +115,7 @@ aside {
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;
-    padding: 8px;
+    padding: 16px;
     display: block;
     margin: 0 auto;
     background: #e9eef2;
@@ -180,6 +180,13 @@ aside .muted {
     max-width: 18px;
     flex-shrink: 0;
     color: #526c82;
+}
+
+/* Email address */
+
+.links .email {
+    font-size: 12px;
+    white-space: nowrap;
 }
 
 
