@@ -259,6 +259,13 @@ section + section {
     padding-top: 12px;
 }
 
+/* Publication Awards */
+
+.paper-award {
+    color: #28648a;
+    font-size: 14px;
+    font-weight: 600;
+}
 
 /* ==================================================
    09. Education
